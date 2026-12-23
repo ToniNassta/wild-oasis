@@ -8,7 +8,7 @@ An internal hotel management app for the staff of a small boutique hotel with 8 
 
 ## Demo video
 
-[Watch the 2-minute demo](screenshots/video.mp4)
+[Watch the 2-minute demo](https://youtu.be/sab8oTnKZp8)
 
 ## Screenshots
 
