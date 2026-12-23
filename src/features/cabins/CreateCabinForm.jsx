@@ -71,7 +71,7 @@ function CreateCabinForm({ cabinToEdit = {}, onCloseModal }) {
           disabled={isWorking}
           id="name"
           {...register("name", {
-            required: "This is field is required!",
+            required: "This field is required!",
           })}
         />
       </FormRow>
@@ -100,7 +100,7 @@ function CreateCabinForm({ cabinToEdit = {}, onCloseModal }) {
             required: "This field is required!",
             min: {
               value: 50,
-              message: "",
+              message: "The price has to be at least $50",
             },
             deps: "discount",
           })}
@@ -117,7 +117,7 @@ function CreateCabinForm({ cabinToEdit = {}, onCloseModal }) {
             required: "This field is required!",
             validate: (value) =>
               Number(value) <= Number(getValues().regularPrice) ||
-              "Discount should be less then the regular price",
+              "Discount should be less than the regular price",
           })}
         />
       </FormRow>
@@ -127,8 +127,8 @@ function CreateCabinForm({ cabinToEdit = {}, onCloseModal }) {
         error={errors?.description?.message}
       >
         <Textarea
-          type="number"
           id="description"
+          disabled={isWorking}
           defaultValue=""
           {...register("description", {
             required: "This field is required!",
@@ -138,6 +138,7 @@ function CreateCabinForm({ cabinToEdit = {}, onCloseModal }) {
 
       <FormRow label="Cabin photo" error={errors?.image?.message}>
         <FileInput
+          disabled={isWorking}
           id="image"
           accept="image/*"
           {...register("image", {

@@ -114,7 +114,7 @@ function Window({ children, name }) {
   );*/
   }
 
-  const { ref } = useOutsideClick(close);
+  const ref = useOutsideClick(close);
 
   if (name !== openName) return null;
 

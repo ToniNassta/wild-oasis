@@ -106,8 +106,8 @@ function CheckinBooking() {
           id="confirm"
           disabled={confirmPaid || isCheckingIn}
         >
-          I confirm that the ${guests.fullName} has paid the total amount
-          of{" "}
+          {`I confirm that the ${guests.fullName} has paid the total amount
+          of ${addBreakfast ? formatCurrency(optionalBreakfastPrice + totalPrice) : formatCurrency(totalPrice)}`}
         </Checkbox>
       </Box>
 

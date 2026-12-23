@@ -15,7 +15,7 @@ function CabinTableOperations() {
       />
       <SortBy
         options={[
-          { value: "name-as", Label: "Sort by name (A-Z)" },
+          { value: "name-asc", Label: "Sort by name (A-Z)" },
           { value: "name-desc", Label: "Sort by name (Z-A)" },
           { value: "regularPrice-asc", Label: "Sort by price (low first)" },
           { value: "regularPrice-desc", Label: "Sort by price (high first)" },

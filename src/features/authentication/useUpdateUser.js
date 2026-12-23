@@ -11,7 +11,7 @@ export function useUpdateUser() {
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["user"] });
 
-      toast.success("User accont successfully updated!");
+      toast.success("User account successfully updated!");
     },
     onError: (error) => {
       toast.error(error.message);

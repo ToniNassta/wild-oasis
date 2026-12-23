@@ -18,7 +18,7 @@ export function useLogin() {
 
     onError: (error) => {
       console.log(error.message);
-      toast.error("Provided email an password are incorrect");
+      toast.error("Provided email and password are incorrect");
     },
   });
 

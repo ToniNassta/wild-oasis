@@ -24,14 +24,14 @@ function ProtectedRoute({ children }) {
     [navigate, isAuthenticated, isLoading],
   );
 
-  if (isAuthenticated) return children;
-
   if (isLoading)
     return (
       <FullPage>
         <Spinner />
       </FullPage>
     );
+
+  if (isAuthenticated) return children;
 }
 
 export default ProtectedRoute;

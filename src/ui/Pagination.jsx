@@ -88,8 +88,7 @@ function Pagination({ count }) {
         <span>
           {currentPage === pageCount ? count : currentPage * PAGE_SIZE}
         </span>{" "}
-        of <span>{count}</span>
-        results
+        of <span>{count}</span> results
       </P>
       <Buttons>
         <PaginationButton disabled={currentPage === 1} onClick={prevPage}>
@@ -99,7 +98,7 @@ function Pagination({ count }) {
           disabled={currentPage === pageCount}
           onClick={nextPage}
         >
-          <span>next</span> <HiChevronRight />
+          <span>Next</span> <HiChevronRight />
         </PaginationButton>
       </Buttons>
     </StyledPagination>

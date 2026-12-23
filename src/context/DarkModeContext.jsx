@@ -38,7 +38,7 @@ function useDarkMode() {
   const context = useContext(DarkModeContext);
 
   if (context === undefined)
-    throw new Error("Context used outiside the post provider");
+    throw new Error("Context used outside the dark mode provider");
 
   return context;
 }

@@ -19,7 +19,7 @@ function Select({ options, value, type, onChange }) {
     <StyledSelect value={value} type={type} onChange={onChange}>
       {options.map((option) => (
         <option key={option.value} value={option.value}>
-          {option.label}
+          {option.Label}
         </option>
       ))}
     </StyledSelect>
